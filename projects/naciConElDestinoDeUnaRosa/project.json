@@ -5,9 +5,42 @@
   "place": "[Hangar](https://www.instagram.com/hangar_org/) Barcelona. [DA2 Domus Artium](https://www.instagram.com/da2domusartium2002/) Salamanca.",
   "date": "Marzo/Agosto 2026",
   "credits": [
-    { "role": "FOTOGRAFÍA", "name": "Andrea Carilla" },
-    { "role": "ARTIST", "name": "Ali Arévalo", "url": "https://www.instagram.com/arevalo_ali_/" }
+    {
+      "role": "FOTOGRAFÍA",
+      "name": "Andrea Carilla"
+    },
+    {
+      "role": "ARTIST",
+      "name": "Ali Arévalo",
+      "url": "https://www.instagram.com/arevalo_ali_/"
+    }
   ],
-  "cover": ["1"],
-  "photos": ["2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24"]
+  "cover": [
+    "1"
+  ],
+  "photos": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24"
+  ]
 }

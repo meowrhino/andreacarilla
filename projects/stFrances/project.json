@@ -5,9 +5,22 @@
   "url": "https://www.instagram.com/__st.frances/?hl=es",
   "place": "bristol",
   "credits": [
-    { "role": "PHOTOGRAPHY, RETOUCH", "name": "Andrea Carilla" },
-    { "role": "creative direction, artist, musician", "name": "st. frances", "url": "https://www.instagram.com/__st.frances/" }
+    {
+      "role": "PHOTOGRAPHY, RETOUCH",
+      "name": "Andrea Carilla"
+    },
+    {
+      "role": "creative direction, artist, musician",
+      "name": "st. frances",
+      "url": "https://www.instagram.com/__st.frances/"
+    }
   ],
-  "cover": ["1"],
-  "photos": ["2", "3", "4"]
+  "cover": [
+    "1"
+  ],
+  "photos": [
+    "2",
+    "3",
+    "4"
+  ]
 }

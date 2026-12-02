@@ -8,6 +8,13 @@
     "Mediante la repetición y la serialidad, el proyecto construye una cartografía visual de cuerpos diversos atravesados por las tensiones del sistema cisheteropatriarcal. Los recogidos se revelan como actos simultáneamente de sumisión y rebeldía, donde el dolor físico de ciertos peinados simboliza la presión estética. Al apropiarse de imágenes pobres y dotarlas de sentido, la obra se opone a la lógica capitalista de la mejora técnica infinita y resignifica la fotografía como un medio crítico contemporáneo.",
     "*Imagen pobre es una imagen de baja calidad, degradada por la compresión digital, la redistribución no oficial o la circulación masiva en internet. A pesar de su mala resolución, tiene un alto valor político y cultural porque se aleja de los estándares comerciales y elitistas del arte y el cine tradicionales."
   ],
-  "cover": ["1"],
-  "photos": ["2", "3", "4", "5"]
+  "cover": [
+    "1"
+  ],
+  "photos": [
+    "2",
+    "3",
+    "4",
+    "5"
+  ]
 }

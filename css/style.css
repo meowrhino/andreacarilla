@@ -401,18 +401,3 @@ span.meta {
     width: min(80vw, 512px);
   }
 }
-
-/* Sin animaciones si el sistema pide reducir movimiento */
-@media (prefers-reduced-motion: reduce) {
-  .portada {
-    transition: none;
-  }
-
-  .project-link {
-    animation: none;
-  }
-
-  .diario-gallery {
-    scroll-behavior: auto;
-  }
-}

@@ -8,9 +8,20 @@
     "Editorial fundada por [sofia milena](https://www.instagram.com/sofimezaaa/) y andrea carilla. Este proyecto nace de la necesidad de crear de forma colectiva y autoeditada, explorando lo visual como un medio de expresión y comunicación. Creemos en la fotografía y en su capacidad de resistir los cánones elitistas y técnicos que la encasillan."
   ],
   "credits": [
-    { "role": "cofundadora", "name": "sofia milena", "url": "https://www.instagram.com/sofimezaaa/" },
-    { "role": "cofundadora", "name": "Andrea Carilla" }
+    {
+      "role": "cofundadora",
+      "name": "sofia milena",
+      "url": "https://www.instagram.com/sofimezaaa/"
+    },
+    {
+      "role": "cofundadora",
+      "name": "Andrea Carilla"
+    }
   ],
-  "cover": ["1"],
-  "photos": ["2"]
+  "cover": [
+    "1"
+  ],
+  "photos": [
+    "2"
+  ]
 }
